@@ -11,7 +11,7 @@ require (
 	github.com/natefinch/lumberjack v2.0.0+incompatible
 	github.com/scylladb/go-set v1.0.2
 	github.com/sherbakovAE/yandex-dialogs v0.1.0
-	github.com/sirupsen/logrus v1.4.2
+	github.com/sirupsen/logrus v1.8.3
 	github.com/texttheater/golang-levenshtein v0.0.0-20190717060638-b7aaf30637d6
 	gopkg.in/natefinch/lumberjack.v2 v2.0.0 // indirect
 )
